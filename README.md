@@ -16,4 +16,8 @@ The audit was developed by Eticas, the Taxi Project 2.0, an organization aiming 
 
 Examining these three concerns, we seek to identify how algorithms and AI systems challenge traditional notions of compliance with competition, labor and consumer law, and the extent to which current legal frameworks sufficiently address these new challenges. With this, we aim to uncover the potentially harmful effects of using algorithms in the platform economy on competitors, workers and users.
 
-The present repository includes the main datasets analyzed for the final report. Additionally, it includes the final report and some of the main graphics to illustrate the main findings. 
+The present repository includes the main datasets analyzed for the final report. Additionally, it includes the final report and some of the main graphics to illustrate the main findings.
+
+## License
+
+The report, datasets and graphs in this repository are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Attribution required: *Eticas, Taxi Project 2.0 and Observatorio TAS, "Auditing Uber, Bolt and Cabify"*.
